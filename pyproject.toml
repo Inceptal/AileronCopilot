@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aileron-copilot"
+version = "0.1.0"
+description = "Explainable aircraft maintenance knowledge copilot demo"
+requires-python = ">=3.11"
+dependencies = [
+  "boto3>=1.35",
+  "fastapi>=0.115",
+  "pandas>=2.2",
+  "pgvector>=0.3",
+  "pypdf>=5.0",
+  "psycopg[binary]>=3.2",
+  "pydantic-settings>=2.6",
+  "requests>=2.32",
+  "streamlit>=1.40",
+  "uvicorn[standard]>=0.32",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[tool.setuptools.packages.find]
+include = ["aileron*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

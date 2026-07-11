@@ -1,0 +1,43 @@
+# Fill placeholders before deploying with Azure Container Apps.
+# Build and push the Dockerfile image to Azure Container Registry first.
+name: aileron-copilot-api
+type: Microsoft.App/containerApps
+location: <azure-region>
+properties:
+  managedEnvironmentId: <container-app-environment-resource-id>
+  configuration:
+    ingress:
+      external: true
+      targetPort: 8000
+    secrets:
+      - name: database-url
+        value: <postgresql-connection-string>
+      - name: aws-access-key-id
+        value: <demo-only-aws-access-key-id>
+      - name: aws-secret-access-key
+        value: <demo-only-aws-secret-access-key>
+  template:
+    containers:
+      - name: api
+        image: <azure-container-registry>.azurecr.io/aileron-copilot:<tag>
+        env:
+          - name: DATABASE_URL
+            secretRef: database-url
+          - name: EMBEDDING_PROVIDER
+            value: bedrock_titan
+          - name: BEDROCK_REGION
+            value: ap-southeast-1
+          - name: BEDROCK_TITAN_MODEL_ID
+            value: amazon.titan-embed-text-v2:0
+          - name: BEDROCK_CLAUDE_MODEL_ID
+            value: <bedrock-claude-model-or-inference-profile>
+          - name: AWS_ACCESS_KEY_ID
+            secretRef: aws-access-key-id
+          - name: AWS_SECRET_ACCESS_KEY
+            secretRef: aws-secret-access-key
+        resources:
+          cpu: 1.0
+          memory: 2Gi
+    scale:
+      minReplicas: 0
+      maxReplicas: 3

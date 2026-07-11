@@ -1,0 +1,106 @@
+{
+  "generated_on": "2026-07-11",
+  "scope": "Public sources for an A320/A321-family hackathon demonstration",
+  "sources": [
+    {
+      "id": "vietjet_h1_2024_fleet",
+      "title": "Vietjet Key Highlights H1 2024",
+      "publisher": "Vietjet Aviation JSC",
+      "url": "https://ir.vietjetair.com/File_Upload/financial-information/key-highlight-presentation/2024/VJ%20key%20highlight%20q2%202024.pdf",
+      "filename": "vietjet/vietjet_key_highlights_h1_2024.pdf",
+      "kind": "fleet_context",
+      "usage": "Official public fleet context only",
+      "operational_authority": false
+    },
+    {
+      "id": "faa_a320_mmel_rev31_draft",
+      "title": "FAA A320 Master Minimum Equipment List Revision 31 Draft",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://www.faa.gov/aircraft/draft_docs/mmel/MMEL_A-320_Rev_31_Draft.pdf",
+      "filename": "faa/MMEL_A-320_Rev_31_Draft.pdf",
+      "kind": "mmel_draft",
+      "usage": "Public draft for demonstration and retrieval evaluation",
+      "operational_authority": false
+    },
+    {
+      "id": "faa_sdr_2025",
+      "title": "FAA Service Difficulty Reports 2025",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://external.apic4e.faa.gov/sdrs/retrieve/SDR-2025.csv",
+      "filename": "faa/SDR-2025.csv",
+      "kind": "historical_defects",
+      "usage": "Global historical defect examples, never represented as Vietjet data",
+      "operational_authority": false
+    },
+    {
+      "id": "faa_sdr_2024",
+      "title": "FAA Service Difficulty Reports 2024",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://external.apic4e.faa.gov/sdrs/retrieve/SDR-2024.csv",
+      "filename": "faa/SDR-2024.csv",
+      "kind": "historical_defects",
+      "usage": "Global historical defect examples, never represented as Vietjet data",
+      "operational_authority": false
+    },
+    {
+      "id": "nasa_asrs_maintenance_reports",
+      "title": "ASRS Database Report Set: Maintenance Reports",
+      "publisher": "NASA Aviation Safety Reporting System",
+      "url": "https://asrs.arc.nasa.gov/docs/rpsts/mechanic.pdf",
+      "filename": "nasa/asrs_maintenance_reports.pdf",
+      "kind": "safety_narratives",
+      "usage": "De-identified voluntary reports with NASA caveats preserved",
+      "operational_authority": false
+    },
+    {
+      "id": "easa_ad_2025_0158r1",
+      "title": "EASA Airworthiness Directive 2025-0158R1",
+      "publisher": "European Union Aviation Safety Agency",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0158R1.pdf/AD_2025-0158R1_1",
+      "filename": "easa/EASA_AD_2025_0158R1.pdf",
+      "kind": "airworthiness_directive",
+      "usage": "Public regulatory source; applicability must be verified",
+      "operational_authority": true
+    },
+    {
+      "id": "easa_ad_2025_0066",
+      "title": "EASA Airworthiness Directive 2025-0066",
+      "publisher": "European Union Aviation Safety Agency",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2025_0066.pdf/AD_2025-0066_1",
+      "filename": "easa/EASA_AD_2025_0066.pdf",
+      "kind": "airworthiness_directive",
+      "usage": "Public regulatory source; applicability must be verified",
+      "operational_authority": true
+    },
+    {
+      "id": "easa_ad_2021_0150_a321neo",
+      "title": "EASA Airworthiness Directive 2021-0150: A320-family NEO MMEL amendment",
+      "publisher": "European Union Aviation Safety Agency",
+      "url": "https://ad.easa.europa.eu/blob/EASA_AD_2021_0150_C1_superseded.pdf/AD_2021-0150_1",
+      "filename": "easa/EASA_AD_2021_0150_A321neo.pdf",
+      "kind": "airworthiness_directive",
+      "usage": "Public A321neo-related regulatory reference; confirm current applicability and supersedure before use",
+      "operational_authority": true
+    },
+    {
+      "id": "airbus_a320_aircraft_characteristics",
+      "title": "A320 Aircraft Characteristics: Airport and Maintenance Planning",
+      "publisher": "Airbus",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf",
+      "filename": "airbus/a320_aircraft_characteristics_2026-07.pdf",
+      "kind": "aircraft_characteristics",
+      "usage": "Publicly hosted reference; retain Airbus copyright notice",
+      "operational_authority": false
+    },
+    {
+      "id": "airbus_a321_aircraft_characteristics",
+      "title": "A321 Aircraft Characteristics: Airport and Maintenance Planning",
+      "publisher": "Airbus",
+      "url": "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf",
+      "filename": "airbus/a321_aircraft_characteristics_2026-07.pdf",
+      "kind": "aircraft_characteristics",
+      "usage": "Publicly hosted reference; retain Airbus copyright notice",
+      "operational_authority": false
+    }
+  ]
+}

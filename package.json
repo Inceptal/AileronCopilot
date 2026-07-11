@@ -1,0 +1,13 @@
+{
+  "name": "aileron-copilot-demo-capture",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup:video": "playwright install chromium",
+    "record:demo": "node scripts/record-demo.mjs"
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "playwright": "^1.53.0"
+  }
+}

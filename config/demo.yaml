@@ -1,0 +1,11 @@
+product_name: Aileron Copilot
+demo_name: Aileron Copilot for Vietjet
+aircraft_family: Airbus A320/A321
+hero_aircraft: Airbus A321neo
+station: SGN
+disclaimer: Hackathon demonstration using public and synthetic data. Not approved maintenance data.
+colors:
+  primary: "#D71920"
+  accent: "#FFD200"
+  background: "#F7F7F7"
+

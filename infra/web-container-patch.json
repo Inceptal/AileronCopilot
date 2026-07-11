@@ -1,0 +1,18 @@
+{
+  "properties": {
+    "template": {
+      "containers": [
+        {
+          "name": "aileron-copilot",
+          "image": "inceptalpreview.azurecr.io/aileron-copilot:web-v6",
+          "command": ["/docker-entrypoint.sh"],
+          "args": ["nginx", "-g", "daemon off;"],
+          "resources": {
+            "cpu": 0.5,
+            "memory": "1Gi"
+          }
+        }
+      ]
+    }
+  }
+}

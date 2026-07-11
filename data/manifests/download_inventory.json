@@ -1,0 +1,72 @@
+[
+  {
+    "id": "vietjet_h1_2024_fleet",
+    "status": "downloaded",
+    "path": "data/raw/vietjet/vietjet_key_highlights_h1_2024.pdf",
+    "bytes": 2398385,
+    "sha256": "66b4900bf9f05dbc80aee4eeaeb1c5e4487906649af9037d02918e4012026fc0"
+  },
+  {
+    "id": "faa_a320_mmel_rev31_draft",
+    "status": "downloaded",
+    "path": "data/raw/faa/MMEL_A-320_Rev_31_Draft.pdf",
+    "bytes": 4138828,
+    "sha256": "a444ab81540f8482ff6c4434dcd8e386ece1de18aa16632717db7d12ef7a8c28"
+  },
+  {
+    "id": "faa_sdr_2025",
+    "status": "downloaded",
+    "path": "data/raw/faa/SDR-2025.csv",
+    "bytes": 33082405,
+    "sha256": "8fa51a29becda5d9c46f2726325452bdeb1decc4d4bc5eb4d31cd094f169561b"
+  },
+  {
+    "id": "faa_sdr_2024",
+    "status": "downloaded",
+    "path": "data/raw/faa/SDR-2024.csv",
+    "bytes": 33743573,
+    "sha256": "0ec88e723365194d01721d0a00842b969bb8f03f62c85ac2708d0c903ac8cb61"
+  },
+  {
+    "id": "nasa_asrs_maintenance_reports",
+    "status": "downloaded",
+    "path": "data/raw/nasa/asrs_maintenance_reports.pdf",
+    "bytes": 551452,
+    "sha256": "2755cdb6659aa7b58d1eff6a3969258aa089af3434b9d40b6407504e191e66c8"
+  },
+  {
+    "id": "easa_ad_2025_0158r1",
+    "status": "downloaded",
+    "path": "data/raw/easa/EASA_AD_2025_0158R1.pdf",
+    "bytes": 218908,
+    "sha256": "cf83475ca785b7c4b62279a810b3c109b36243686da607cc3fb6e8783a7992fc"
+  },
+  {
+    "id": "easa_ad_2025_0066",
+    "status": "downloaded",
+    "path": "data/raw/easa/EASA_AD_2025_0066.pdf",
+    "bytes": 211003,
+    "sha256": "6652e1bb61c32c4927fd85c1b1de947d1923d0a8f9a4f05cb92b9505a6b9bc4a"
+  },
+  {
+    "id": "easa_ad_2021_0150_a321neo",
+    "status": "downloaded",
+    "path": "data/raw/easa/EASA_AD_2021_0150_A321neo.pdf",
+    "bytes": 229084,
+    "sha256": "70e05a978c298956d9a05512cfadca24f05492033cb5b0f04ba21550f93610b9"
+  },
+  {
+    "id": "airbus_a320_aircraft_characteristics",
+    "status": "downloaded",
+    "path": "data/raw/airbus/a320_aircraft_characteristics_2026-07.pdf",
+    "bytes": 7141230,
+    "sha256": "38ea27dbe76b510fb4fc83ae991f81732c5c28b2a29266f145a8356133876831"
+  },
+  {
+    "id": "airbus_a321_aircraft_characteristics",
+    "status": "downloaded",
+    "path": "data/raw/airbus/a321_aircraft_characteristics_2026-07.pdf",
+    "bytes": 12765980,
+    "sha256": "50ae7a11b9834cbb1b0f8b862fcb6e85aa7817e77596cd12903033e81456d40d"
+  }
+]

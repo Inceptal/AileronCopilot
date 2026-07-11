@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aileron Copilot for Vietjet</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="landing.css" />
+    <link rel="stylesheet" href="experience.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand"><span class="mark">A</span><div><strong>Aileron Copilot</strong><small>for Vietjet</small></div><span class="demo-badge">▣&nbsp; DEMO MODE · A321neo</span></div>
+        <div class="top-meta">
+          <div class="meta-chip"><i>◷</i><span><b id="clock">09:32</b><small>ICT</small></span></div>
+          <div class="meta-chip"><i>✈</i><span><b>VJC123</b><small>A321neo</small></span></div>
+          <div class="meta-chip"><i>⌖</i><span><b id="station">SGN</b><small id="station-name">Tan Son Nhat</small></span></div>
+          <label class="scenario-select" for="scenario-picker"><span>CASE</span><select id="scenario-picker" aria-label="Select demo scenario"></select></label>
+          <button class="profile-button"><span>EN</span><b>Engineer</b><i>⌄</i></button>
+        </div>
+      </header>
+
+      <aside class="sidebar" aria-label="Application navigation">
+        <button class="nav-item" data-route="home"><span>⌂</span>Home</button>
+        <button class="nav-item active" data-route="copilot"><span>▣</span>Copilot</button>
+        <button class="nav-item" data-route="scenarios"><span>▱</span>Scenarios</button>
+        <button class="nav-item" data-route="library"><span>▤</span>Library</button>
+        <button class="nav-item" data-route="effectivity"><span>♢</span>Effectivity</button>
+        <button class="nav-item" data-route="aircraft"><span>✈</span>Aircraft</button>
+        <button class="nav-item" data-route="reports"><span>▥</span>Reports</button>
+        <button class="nav-item" data-route="audit"><span>▧</span>Audit</button>
+        <button class="nav-item" data-route="admin"><span>⚙</span>Admin</button>
+        <div class="data-state"><span>Data status</span><b>● Connected</b><small>Last sync<br>09:30 UTC</small></div>
+      </aside>
+
+      <main class="workspace">
+        <div id="copilot-view">
+        <section class="defect-context" id="defect-context">
+          <button id="context-toggle" class="context-toggle" aria-expanded="false"><span>›</span><b>Defect report context</b><small>Engineer can add live observations before analysis</small></button>
+          <div id="context-form" class="context-form hidden">
+            <textarea id="defect-input" aria-label="Defect report"></textarea>
+            <div class="context-actions"><span id="context-status">Ready for review</span><button id="analyze-button" class="primary">Run cited assessment</button></div>
+          </div>
+        </section>
+
+        <section class="ai-workbench" aria-label="Aileron Copilot question workspace">
+          <header class="ai-workbench-header">
+            <div><span class="section-kicker">AILERON REASONING WORKSPACE</span><h2>Ask the maintenance copilot</h2><p>Ask a defect, procedure, reference, or dispatch question. Every response is linked to the evidence it used.</p></div>
+            <div class="ai-state"><span class="pulse"></span><b>Evidence-grounded</b><small>Aircraft context locked</small></div>
+          </header>
+          <div class="ai-query-row">
+            <textarea id="copilot-question" aria-label="Ask Aileron Copilot" placeholder="Example: What must I confirm before I assess dispatch for this defect?"></textarea>
+            <button id="ask-copilot" class="primary">Ask Copilot</button>
+          </div>
+          <div id="prompt-chips" class="prompt-chips"></div>
+          <article id="copilot-answer" class="copilot-answer">
+            <div class="answer-placeholder"><span>✦</span><div><b>Ready to reason over the active source chain</b><p>Ask a question or select a guided prompt. Aileron will retrieve sources, check aircraft applicability, and show the cited answer.</p></div></div>
+          </article>
+        </section>
+
+        <section class="main-grid">
+          <div class="left-column">
+            <article class="assessment-card">
+              <div class="aircraft-watermark">✈</div>
+              <div id="aircraft-locator" class="aircraft-locator" aria-label="Aircraft zone locator"></div>
+              <div class="assessment-content">
+                <div class="active-label">ACTIVE SCENARIO <span id="scenario-number">01</span></div>
+                <h1 id="scenario-title">PACK 1 fault after engine start</h1>
+                <div id="scenario-tags" class="tags"></div>
+                <div class="alert"><span>⚠</span><b id="alert-text">Revision conflict detected</b><strong id="confidence">92% confidence</strong></div>
+                <div class="assessment-table">
+                  <div><span>Likely system</span><b id="likely-system">Air conditioning</b></div>
+                  <div><span>Decision status</span><b class="amber" id="decision-status">Engineer review required</b></div>
+                  <div><span>Evidence status</span><b class="red" id="evidence-status">3 current sources retrieved</b></div>
+                </div>
+              </div>
+            </article>
+
+            <div class="bottom-grid">
+              <article class="trace-card">
+                <header><h2>Grounded assessment trace</h2><button class="icon-button" data-route="audit" title="Open audit trail">↗</button></header>
+                <ol id="trace" class="trace"></ol>
+              </article>
+              <article class="action-card">
+                <div class="shield">♢</div>
+                <h2>Every claim traceable</h2>
+                <p>Jump directly to the source evidence, exact revision, effectivity and decision gates.</p>
+                <button id="open-package" class="outline-button">▧&nbsp;&nbsp; Open evidence package</button>
+              </article>
+            </div>
+          </div>
+
+          <aside class="evidence-panel">
+            <header><h2>▧&nbsp;&nbsp; Cited evidence</h2><span id="evidence-count">3</span></header>
+            <p class="panel-subtitle">Click a source to inspect the exact excerpt and why it applies.</p>
+            <div id="evidence-list"></div>
+          </aside>
+        </section>
+        </div>
+        <section id="module-view" class="module-view hidden" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <div id="evidence-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="package-title">
+      <div class="modal-backdrop" data-close-modal></div>
+      <section class="modal-card">
+        <header class="modal-header"><div><span class="section-kicker">CITED EVIDENCE PACKAGE</span><h2 id="package-title">Engineer review package</h2><p id="package-subtitle">A321neo · ATA 21 · 3 current sources</p></div><button class="close-button" data-close-modal aria-label="Close evidence package">×</button></header>
+        <div class="modal-body">
+          <nav id="package-sources" class="package-sources" aria-label="Evidence sources"></nav>
+          <article class="source-reader">
+            <div class="reader-meta"><span id="reader-authority">CONTROLLED SOURCE</span><span id="reader-revision">REV 47</span></div>
+            <h3 id="reader-title">Source title</h3>
+            <div class="reader-chips"><span id="reader-task">Task</span><span id="reader-effectivity">Effectivity</span></div>
+            <p id="reader-excerpt" class="reader-excerpt"></p>
+            <div class="reader-grid"><div><small>Why it applies</small><p id="reader-why"></p></div><div><small>Decision gate</small><p id="reader-gate"></p></div></div>
+            <div id="revision-note" class="revision-note"><b>Revision awareness</b><span>Current revision matched to selected aircraft effectivity.</span></div>
+            <div class="reader-actions"><button id="copy-citation" class="outline-button">Copy citation</button><button id="compare-revision" class="outline-button">Compare revision</button><button id="signoff-button" class="primary">Mark reviewed</button></div>
+          </article>
+        </div>
+      </section>
+    </div>
+    <div id="toast" class="toast hidden" role="status"></div>
+    <script src="app.js"></script>
+    <script src="experience.js"></script>
+  </body>
+</html>
